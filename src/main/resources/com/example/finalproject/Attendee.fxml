@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Eventsys.AttendeeControl">
+   <top>
+      <AnchorPane prefHeight="65.0" prefWidth="600.0" style="-fx-background-color: #1C1C1C;" BorderPane.alignment="CENTER">
+         <children>
+            <Label layoutX="24.0" layoutY="15.0" text="Degla" textFill="GOLD">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+            <Line endX="-122.5999755859375" endY="32.59999084472656" layoutX="229.0" layoutY="33.0" startX="-122.5999755859375" startY="-32.999996185302734" stroke="GOLD" strokeWidth="3.0" />
+            <Label layoutX="230.0" layoutY="19.0" text="Book an Event" textFill="GOLD">
+               <font>
+                  <Font name="Verdana Bold" size="24.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+   </top>
+   <left>
+      <AnchorPane prefHeight="332.0" prefWidth="604.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label layoutX="68.0" layoutY="14.0" text="Choose Event:">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+            <ChoiceBox fx:id="Eventname" layoutX="68.0" layoutY="51.0" prefHeight="26.0" prefWidth="214.0" />
+            <Button fx:id="Submit" layoutX="412.0" layoutY="271.0" mnemonicParsing="false" onAction="#continueAttendee" prefHeight="26.0" prefWidth="116.0" style="-fx-background-color: #ffd700;" text="Submit">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+   </left>
+</BorderPane>
